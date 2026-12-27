@@ -57,7 +57,7 @@ jobs:
           # --- optional tuning (not secret, visible in logs) ---
           OCI_REGION: ${{ vars.OCI_REGION }}
           SHAPE: ${{ vars.SHAPE }}
-          SHAPE_CONFIGS: ${{ vars.SHAPE_CONFIGS }}
+          SHAPE_CONFIGS: "2:12"
           BOOT_VOLUME_GB: ${{ vars.BOOT_VOLUME_GB }}
           DISPLAY_NAME: ${{ vars.DISPLAY_NAME }}
           RUN_MINUTES: "350"
