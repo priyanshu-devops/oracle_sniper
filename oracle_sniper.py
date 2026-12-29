@@ -321,7 +321,7 @@ def run():
                     time.sleep(3)
                     continue
                 if err.status == 429:
-                    log(f"#{attempt} rate limited (429) - backing off")
+                    log(f"#{attempt} {size}: rate limited (429) - backing off")
                     wait = RETRY_INTERVAL * 3
                     break
                 if err.code == "LimitExceeded" or "limit" in (err.message or "").lower():
